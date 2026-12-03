@@ -1,0 +1,13 @@
+{
+  "name": "apis-blog-neto",
+  "private": true,
+  "workspaces": ["shared", "api-admin", "api-metrics"],
+  "scripts": {
+    "dev:api": "npm run dev -w api-admin",
+    "dev:metrics": "npm run dev -w api-metrics",
+    "migrate": "npm run migrate -w api-admin",
+    "create-admin": "npm run create-admin -w api-admin --",
+    "test:contract": "node --test tests/contract.test.mjs",
+    "test:v1": "npm run test:v1 -w api-admin"
+  }
+}
