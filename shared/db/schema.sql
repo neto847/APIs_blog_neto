@@ -118,7 +118,7 @@ CREATE TABLE IF NOT EXISTS events (
   FOREIGN KEY (visit_id) REFERENCES visits(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
--- Imágenes subidas desde el editor (se guardan en la BD: Vercel no tiene disco persistente)
+-- Imágenes subidas desde el editor (se guardan en la BD: así viajan con los respaldos de la base)
 CREATE TABLE IF NOT EXISTS media (
   id         INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   name       VARCHAR(255) NOT NULL DEFAULT '',

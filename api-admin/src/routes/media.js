@@ -3,7 +3,7 @@ import { query } from '@blog/shared/db.js';
 import { requireAuth } from '@blog/shared/auth.js';
 import { idSchema } from '@blog/shared/validate.js';
 
-// 4 MB: es el máximo que admite una función de Vercel por petición
+// Máximo por archivo (se guarda en la base de datos)
 const MAX_BYTES = 4 * 1024 * 1024;
 
 // Se comprueba el contenido real (firma del archivo), no solo el Content-Type que declara el cliente.

@@ -5,8 +5,7 @@ export const pool = mysql.createPool({
   ...config.db,
   charset: 'utf8mb4',
   timezone: 'Z',
-  // En serverless cada instancia tiene su propio pool: pocas conexiones por instancia
-  connectionLimit: config.isProd ? 3 : 10,
+  connectionLimit: 10,
 });
 
 // Devuelve solo las filas (o el resultado de INSERT/UPDATE).

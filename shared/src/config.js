@@ -17,6 +17,8 @@ const list = (v) => (v || '').split(',').map((s) => s.trim()).filter(Boolean);
 export const config = {
   isProd,
   port: Number(process.env.PORT || 4000),
+  // En el servidor es 127.0.0.1 (solo Nginx llega); sin definir escucha en todas las interfaces
+  host: process.env.HOST || undefined,
   db: {
     host: process.env.DB_HOST || 'localhost',
     port: Number(process.env.DB_PORT || 3306),

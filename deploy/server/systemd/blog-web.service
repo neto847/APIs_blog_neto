@@ -1,0 +1,14 @@
+[Unit]
+Description=Blog Neto - web
+After=network.target mysql.service
+
+[Service]
+User=ubuntu
+WorkingDirectory=/opt/blog-neto/web
+Environment=NODE_ENV=production HOST=127.0.0.1 PORT=4321
+ExecStart=/usr/bin/node dist/server/entry.mjs
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

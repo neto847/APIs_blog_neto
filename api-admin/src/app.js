@@ -16,7 +16,7 @@ import { requireAuth } from '@blog/shared/auth.js';
 
 export const app = express();
 
-// Detrás de un proxy (Vercel, nginx) hay que confiar en él para ver la IP real
+// Detrás de un proxy (Nginx) hay que confiar en él para ver la IP real
 if (config.isProd) app.set('trust proxy', 1);
 app.use(helmet());
 app.use(cors({ origin: [...config.adminOrigins, ...config.publicOrigins], credentials: true }));

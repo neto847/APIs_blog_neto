@@ -1,0 +1,2 @@
+# Los archivos que usa el servidor Linux conservan finales de linea LF
+deploy/server/** text eol=lf

@@ -1,0 +1,7 @@
+[Unit]
+Description=Blog Neto - respaldo de la base
+After=mysql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/blog-respaldo

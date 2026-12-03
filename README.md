@@ -31,3 +31,7 @@ Requiere Node 22.12 o superior y MySQL 8 o superior.
 
 - `npm run test:contract`: con las dos APIs encendidas. Solo lee.
 - `npm run test:v1`: usa la base configurada; crea datos de prueba y los borra.
+
+## Despliegue
+
+Desplegado en AWS EC2 (sitio: https://blogneto.duckdns.org). Guía y scripts en [deploy/README.md](deploy/README.md).
